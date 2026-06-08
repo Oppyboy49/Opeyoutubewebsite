@@ -1,0 +1,84 @@
+#footer-area{
+    background-color: rgb(2, 58, 39);
+    height: 200px;
+    color: white;
+    display: grid;
+    /* grid-template-columns: 1fr 1fr 1fr; */
+    position: relative;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+#about-area{
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+}
+#about-img{
+    width: 80px;
+    border-radius: 100px;
+    margin-top: 30px;
+}
+
+#footer-text{
+    font-size: 14px;
+    text-align: center;
+    margin-top: 20px;
+    line-height: 20px;
+}
+
+#subscribe-area{
+    border-left: solid 1px #fff;
+    border-right: solid 1px #fff;
+    background-color: rgb(2, 58, 39);
+}
+
+#footer-subscribe,
+#footer-social {
+    text-align: center;
+    font-size: 14px;
+    text-decoration: uppercase;
+}
+
+#pinouts{
+    width: 300px;
+    margin-top: 20px;
+    margin-left: 0;
+    height: 30px;
+}
+
+#btn-join{
+    background-color: black;
+    color: white;
+    width: 50px;
+    border-radius: 5px;
+    padding: 10px 10px;
+
+}
+
+#fb-text {
+    width: 150px;
+    margin-top: 20px;
+    font-size: 14px;
+    text-transform: lowercase;
+}
+
+#link{
+    color: white;
+}
+
+#social-links{
+    margin-left: 0;
+    background-color: rgb(2, 58, 39);
+
+}
+
+li{
+    list-style: none;
+}
+
+#social-area{
+    margin-left: 0;
+    background-color: rgb(2, 58, 39);
+}
